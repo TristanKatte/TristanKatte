@@ -1,18 +1,92 @@
-# About me / Over mij
+# Hi, I'm Tristan 👋
 
-👋 Hallo! Ik ben Tristan, een gedreven persoon om te leren en op weg om een Front-end developer te worden. Mijn vaardigheden liggen in het maken van visueel mooie websites en applicaties en ben leergierig om nieuwe technologie te leren omarmen en toe te passen waar nodig is. Ik ben woonachtig in Montfoort (vlakbij Utrecht)
+### Junior full-stack developer in the making
 
+I build websites and applications that look good and work well. I graduated as a frontend developer in January, and I am now working toward full-stack development. I learn fast and I like to try new technology.
 
-👋 Hello! I am Tristan, a driven person to learn and on my way to becoming a Front-end developer. My skills lie in creating visually beautiful websites and applications and I am eager to learn to embrace new technology and apply it where necessary. I Live in Montfoort (close to Utrecht)
+📍 Montfoort, near Utrecht (Netherlands) · Open to junior full-stack and frontend roles
 
-📨 Je kunt mij bereiken op: 
-- Linkedin
-- Facebook
-- Instagram
-- E-mail (tristankatte@hotmail.com)
+---
 
-📨 You can reach me on: 
-- Linkedin
-- Facebook
-- Instagram
-- E-mail (tristankatte@hotmail.com)
+## 🔭 What I'm doing now
+
+- 📚 Learning full-stack development: _[e.g. Java, Spring Boot, databases]_
+- 🛠️ Building _[name of current project]_: _[one line about what it does and what you used]_
+- 🎯 Looking for my first junior developer role
+
+## 💻 Tech stack
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+_[add the rest you use: e.g. React, TypeScript, Tailwind, Vue]_
+
+**Backend — learning**
+
+_[add what you learn: e.g. Node.js, Express, SQL]_
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+
+## 🚀 Projects
+
+### _[Project name]_ — _[one-line description]_
+_[What it does, for whom, and what problem it solves. One or two sentences.]_
+**Built with:** _[tech]_
+**[Live demo](#)** · **[Code](#)**
+
+### _[Project name]_ — _[one-line description]_
+_[What it does, for whom, and what problem it solves. One or two sentences.]_
+**Built with:** _[tech]_
+**[Live demo](#)** · **[Code](#)**
+
+### _[Project name]_ — _[one-line description]_
+_[What it does, for whom, and what problem it solves. One or two sentences.]_
+**Built with:** _[tech]_
+**[Live demo](#)** · **[Code](#)**
+
+## 📨 Contact
+
+I am happy to talk about junior roles, internships or code.
+
+- 📧 tristankatte@hotmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/_your-handle_)
+- 📸 [Instagram](https://www.instagram.com/_your-handle_)
+- 📘 [Facebook](https://www.facebook.com/_your-handle_)
+
+---
+
+<details>
+<summary>🇳🇱 <strong>Nederlands</strong> (klik om te openen)</summary>
+
+<br>
+
+# Hoi, ik ben Tristan 👋
+
+### Junior full-stack developer in wording
+
+Ik maak websites en applicaties die er goed uitzien en goed werken. In januari rondde ik mijn opleiding tot frontend developer af. Nu werk ik toe naar full-stack development. Ik leer snel en probeer graag nieuwe technologie uit.
+
+📍 Montfoort, vlakbij Utrecht · Open voor junior full-stack en frontend functies
+
+## 🔭 Waar ik nu mee bezig ben
+
+- 📚 Full-stack development leren: _[bijv. Node.js, Express, databases]_
+- 🛠️ _[naam project]_ bouwen: _[één zin over wat het doet en wat je gebruikte]_
+- 🎯 Op zoek naar mijn eerste junior developer functie
+
+## 📨 Contact
+
+Ik praat graag over junior functies, stages of code.
+
+- 📧 tristankatte@hotmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/_jouw-naam_)
+- 📸 [Instagram](https://www.instagram.com/_jouw-naam_)
+- 📘 [Facebook](https://www.facebook.com/_jouw-naam_)
+
+</details>
