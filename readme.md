@@ -33,7 +33,7 @@ I build websites and applications that look good and work well. I graduated as a
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logoColor=white)
 ![Databases](https://img.shields.io/badge/Databases-336791?style=flat&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
+
 
 
 
@@ -42,20 +42,21 @@ I build websites and applications that look good and work well. I graduated as a
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
 
 ## 🚀 Projects
 
-### _[Project name]_ — _[one-line description]_
+### _De Koperen Kat_ — _[one-line description]_
 _[What it does, for whom, and what problem it solves. One or two sentences.]_
 **Built with:** _[tech]_
 **[Live demo](#)** · **[Code](#)**
 
-### _[Project name]_ — _[one-line description]_
+### _Photo Art Experience_ — _[one-line description]_
 _[What it does, for whom, and what problem it solves. One or two sentences.]_
 **Built with:** _[tech]_
 **[Live demo](#)** · **[Code](#)**
 
-### _[Project name]_ — _[one-line description]_
+### _Portfolio_ — _[one-line description]_
 _[What it does, for whom, and what problem it solves. One or two sentences.]_
 **Built with:** _[tech]_
 **[Live demo](#)** · **[Code](#)**
