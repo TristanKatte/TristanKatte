@@ -11,7 +11,7 @@ I build websites and applications that look good and work well. I graduated as a
 ## 🔭 What I'm doing now
 
 - 📚 Learning full-stack development: _[e.g. Java, Spring Boot, databases]_
-- 🛠️ Building _[name of current project]_: _[one line about what it does and what you used]_
+- 🛠️ Building _Photo-Art-Experience_: _A sturdier built photography website using Sveltekit_
 - 🎯 Looking for my first junior developer role
 
 ## 💻 Tech stack
@@ -21,7 +21,9 @@ I build websites and applications that look good and work well. I graduated as a
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-_[add the rest you use: e.g. React, TypeScript, Tailwind, Vue]_
+![Sveltekit](https://img.shields.io/badge/Sveltekit-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
 **Backend — learning**
 
